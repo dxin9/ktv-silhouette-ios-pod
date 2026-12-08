@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.ktv.silhouette</groupId>
+  <artifactId>ktv-silhouette-model</artifactId>
+  <version>1.0.0</version>
+  <packaging>aar</packaging>
+  <name>KTV Silhouette Model</name>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
+</project>
